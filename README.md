@@ -18,6 +18,7 @@ Auth0によるログインフロー確認のための、ローカル開発用デ
 - npm：10.2.3
 
 ## セットアップ
+※ `docker-compose.yml` や `.env.example` に記載されている DB 認証情報（`password` など）および Auth0 のサンプル値は、すべてローカル検証用のダミー値です。本番環境では必ず独自の安全な値に変更してください。
 
 ### 初期設定
 
@@ -54,7 +55,7 @@ docker compose exec api bash -c "php artisan migrate"
 docker compose exec api bash -c "php artisan db:seed"
 
 # 権限変更（注：ローカル開発用）
-docker compose exec api bash -c "chmod -R 777 storage/ bootstrap/cache/"  
+docker compose exec api bash -c "chmod -R 775 storage/ bootstrap/cache/"  
 
 # フロントエンド Next.js 依存関係のインストール
 docker compose exec front sh -c "npm install"

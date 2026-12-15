@@ -45,6 +45,7 @@ services:
       dockerfile: Dockerfile
     ports:
       - 3306:3306
+    # ローカル開発・検証用のダミー値（本番では変更すること）
     environment:
       MYSQL_DATABASE: spa_app
       MYSQL_USER: spa_app
