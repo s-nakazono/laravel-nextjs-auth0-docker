@@ -23,10 +23,10 @@ Auth0によるログインフロー確認のための、ローカル開発用デ
 
 ```bash
 # githubからcodeを取得
-git clone git@github.com:s-nakazono/docker-nextjs-laravel.git
+git clone git@github.com:s-nakazono/laravel-nextjs-auth0-docker.git
 
 # プロジェクトに移動
-cd docker-nextjs-laravel
+cd laravel-nextjs-auth0-docker
 
 # .envファイルの作成
 cp api/.env.example api/.env
