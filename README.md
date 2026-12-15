@@ -1,4 +1,6 @@
-# Next.js × Laravel のDocker環境
+# Next.js × Laravel on Docker
+
+Auth0によるログインフロー確認のための、ローカル開発用デモ環境
 
 ## 環境
 ### ミドルウェア
