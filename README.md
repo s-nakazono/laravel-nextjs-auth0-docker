@@ -1,6 +1,11 @@
 # Next.js × Laravel on Docker
 
-Auth0によるログインフロー確認のための、ローカル開発用デモ環境
+Auth0によるログインフロー確認のための、ローカル開発用デモ環境  
+
+```  
+構成：Next.js（Auth0公式サンプルを使用）/ Laravel（標準ひな形）/ MySQL / Nginx  
+自作部分：Docker Compose構成、各Dockerfile、nginx設定、Auth0連携の動作確認環境
+```
 
 ## 環境
 ### ミドルウェア
